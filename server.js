@@ -146,9 +146,8 @@ app.post('/api/reset', async (req, res) => {
 });
 
 // Start server
-app.listen(PORT, '127.0.0.1', () => {
+app.listen(PORT, '0.0.0.0', () => {
     console.log(`WA Gateway running on port ${PORT}`);
-    console.log(`cPanel: Use host=127.0.0.1 port=${PORT}`);
 });
 
 // Start WhatsApp instance
